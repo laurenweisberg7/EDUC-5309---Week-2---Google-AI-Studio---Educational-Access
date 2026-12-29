@@ -1,3 +1,11 @@
+import img1964TitleVi from '../assets/images/milestone_1964_title_vi_1798484798274.jpg';
+import img1973Hallway from '../assets/images/milestone_1973_hallway_1798487883567.jpg';
+import img1974LauEeoa from '../assets/images/milestone_1974_lau_eeoa_1798484800930.jpg';
+import img1975Idea from '../assets/images/milestone_1975_idea_1798484802770.jpg';
+import img1990AdaFlat from '../assets/images/milestone_1990_ada_flat_1798485766483.jpg';
+import img1990TxGt from '../assets/images/milestone_1990_tx_gt_1798484802092.jpg';
+import img2026TxElps from '../assets/images/milestone_2026_tx_elps_1798485936044.jpg';
+
 export type Jurisdiction = 'federal' | 'texas';
 
 export interface AuthoritativeSource {
@@ -262,7 +270,7 @@ export const MILESTONES: Milestone[] = [
     jurisdictionLabel: 'Federal Law',
     authority: 'U.S. Congress · Enforced by OCR & DOJ',
     legalCitation: '42 U.S.C. § 2000d',
-    imageUrl: '/src/assets/images/milestone_1964_title_vi_1798484798274.jpg',
+    imageUrl: img1964TitleVi,
     imageAlt:
       'Warm gouache editorial illustration of diverse students carrying notebooks walking together up stone steps into a sunlit 1960s brick public school framed by oak trees.',
     figureCaption:
@@ -324,7 +332,7 @@ export const MILESTONES: Milestone[] = [
     jurisdictionLabel: 'Federal Law',
     authority: 'U.S. Congress · Enforced by OCR',
     legalCitation: '29 U.S.C. § 794 · 34 C.F.R. Part 104',
-    imageUrl: '/src/assets/images/milestone_1973_hallway_1798487883567.jpg',
+    imageUrl: img1973Hallway,
     imageAlt:
       'Warm gouache editorial illustration of a smiling student independently using a manual wheelchair along a flat, sunlit 1970s school hallway beside three diverse friends walking and chatting together with books and folders.',
     figureCaption:
@@ -386,7 +394,7 @@ export const MILESTONES: Milestone[] = [
     jurisdictionLabel: 'Federal Law & Court Ruling',
     authority: 'U.S. Supreme Court (Jan. 1974) · U.S. Congress (Aug. 1974)',
     legalCitation: '414 U.S. 563 · 20 U.S.C. § 1703(f)',
-    imageUrl: '/src/assets/images/milestone_1974_lau_eeoa_1798484800930.jpg',
+    imageUrl: img1974LauEeoa,
     imageClassName: 'scale-[1.16] object-center',
     imageAlt:
       'Warm gouache editorial illustration of a diverse 1970s San Francisco elementary classroom table where a teacher shares picture books, globes, and visual cards with a Chinese American student and classmates.',
@@ -449,7 +457,7 @@ export const MILESTONES: Milestone[] = [
     jurisdictionLabel: 'Federal Law',
     authority: 'U.S. Congress · Public Law 94-142 (Renamed IDEA in 1990)',
     legalCitation: '20 U.S.C. § 1400 et seq.',
-    imageUrl: '/src/assets/images/milestone_1975_idea_1798484802770.jpg',
+    imageUrl: img1975Idea,
     imageAlt:
       'Warm gouache editorial illustration of parents, a general education teacher, a specialist, and a smiling young student collaborating around a round wooden table in a sunlit school library.',
     figureCaption:
@@ -511,7 +519,7 @@ export const MILESTONES: Milestone[] = [
     jurisdictionLabel: 'Federal Law',
     authority: 'U.S. Congress · Enforced by DOJ & OCR',
     legalCitation: '42 U.S.C. § 12101 et seq. (Title II & Title III)',
-    imageUrl: '/src/assets/images/milestone_1990_ada_flat_1798485766483.jpg',
+    imageUrl: img1990AdaFlat,
     imageAlt:
       'Warm gouache editorial illustration of a sunlit modern community school campus courtyard with wide level walkways, a completely flat ground-level circular seating plaza with open benches for easy wheelchair access, and students using mobility aids gathering together.',
     figureCaption:
@@ -573,7 +581,7 @@ export const MILESTONES: Milestone[] = [
     jurisdictionLabel: 'Texas State Policy',
     authority: 'Texas Legislature & State Board of Education (SBOE)',
     legalCitation: 'TEC §§ 29.121–29.123 · 19 TAC Ch. 89, Subch. A',
-    imageUrl: '/src/assets/images/milestone_1990_tx_gt_1798484802092.jpg',
+    imageUrl: img1990TxGt,
     imageAlt:
       'Warm gouache editorial illustration of a sunlit Texas school studio with limestone walls where diverse middle school students build a wooden bridge, study botanical specimens, and sketch geometric models with a mentor teacher.',
     figureCaption:
@@ -654,7 +662,7 @@ export const MILESTONES: Milestone[] = [
     jurisdictionLabel: 'Texas State Policy',
     authority: 'Texas State Board of Education (Adopted 2024 · Implemented 2026–27)',
     legalCitation: '19 TAC Ch. 120, Subch. B (§§ 120.20–120.21)',
-    imageUrl: '/src/assets/images/milestone_2026_tx_elps_1798485936044.jpg',
+    imageUrl: img2026TxElps,
     imageAlt:
       'Warm gouache editorial illustration of a smiling teacher sitting beside an emergent bilingual student at a sunlit Texas classroom desk, pointing to visual science cards and an open illustrated notebook with colored pencils and small hands-on models.',
     figureCaption:
