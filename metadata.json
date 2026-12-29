@@ -1,0 +1,6 @@
+{
+  "name": "Access to Learn",
+  "description": "An interactive, accessible timeline of U.S. and Texas educational access milestones designed for K-12 teachers and graduate students exploring learner variability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
