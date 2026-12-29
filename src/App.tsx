@@ -25,13 +25,15 @@ const VALID_PAGES: PageId[] = [
   'sources',
 ];
 
+const SITE_NAME = 'Educational Access Through Time';
+
 const PAGE_TITLES: Record<PageId, string> = {
-  home: 'Overview — Access to Learn',
-  timeline: 'Step 1: Historical Timeline — Access to Learn',
-  differences: 'Step 2: Understand Key Differences — Access to Learn',
-  scenarios: 'Step 3: Classroom Scenarios — Access to Learn',
-  glossary: 'Key Terms Glossary — Access to Learn',
-  sources: 'Authoritative Sources — Access to Learn',
+  home: `Overview — ${SITE_NAME}`,
+  timeline: `Step 1: Historical Timeline — ${SITE_NAME}`,
+  differences: `Step 2: Understand Key Differences — ${SITE_NAME}`,
+  scenarios: `Step 3: Classroom Scenarios — ${SITE_NAME}`,
+  glossary: `Key Terms Glossary — ${SITE_NAME}`,
+  sources: `Authoritative Sources — ${SITE_NAME}`,
 };
 
 function getPageFromHash(): PageId {
@@ -94,7 +96,7 @@ export default function App() {
       const next = getPageFromHash();
       setActivePage(next);
       window.scrollTo({ top: 0, behavior: 'auto' });
-      setAnnouncement(`Opened ${PAGE_TITLES[next].replace(' — Access to Learn', '')} page.`);
+      setAnnouncement(`Opened ${PAGE_TITLES[next].replace(` — ${SITE_NAME}`, '')} page.`);
       requestAnimationFrame(() => {
         mainRef.current?.focus({ preventScroll: true });
       });
@@ -147,7 +149,7 @@ export default function App() {
       window.history.pushState(null, '', `#${page}`);
     }
     window.scrollTo({ top: 0, behavior: 'auto' });
-    setAnnouncement(customAnnouncement ?? `Opened ${PAGE_TITLES[page].replace(' — Access to Learn', '')} page.`);
+    setAnnouncement(customAnnouncement ?? `Opened ${PAGE_TITLES[page].replace(` — ${SITE_NAME}`, '')} page.`);
     // Move keyboard/screen-reader focus smoothly to main content of new page
     requestAnimationFrame(() => {
       mainRef.current?.focus({ preventScroll: true });
@@ -547,7 +549,7 @@ export default function App() {
       <footer className="border-t border-[#D9D3C7] bg-[#F8F6F1] py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-4 text-xs text-[#524C44] sm:flex-row sm:items-center sm:px-6 lg:px-8">
           <div>
-            <p className="font-display text-sm font-semibold text-[#1C1917]">Access to Learn</p>
+            <p className="font-display text-sm font-semibold text-[#1C1917]">Educational Access Through Time</p>
             <p className="mt-0.5">
               Module 2: Learner Variability · Built for graduate education students and K–12 teachers.
             </p>

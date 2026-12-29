@@ -51,8 +51,8 @@ export function SiteHeader({
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#D9D3C7] bg-[#F8F6F1]/95 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-4 py-3.5 sm:px-6 lg:px-8">
-        {/* Zone 1: Single-line brand wordmark returning to Home overview */}
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:gap-6 lg:px-8">
+        {/* Zone 1: Brand wordmark returning to Home overview */}
         <a
           href="#home"
           onClick={(e) => {
@@ -60,13 +60,13 @@ export function SiteHeader({
             handleNav('home');
           }}
           aria-current={activePage === 'home' ? 'page' : undefined}
-          className="font-display text-xl font-semibold tracking-tight text-[#1C1917] whitespace-nowrap shrink-0 hover:text-[#1E3A8A] transition-colors"
+          className="font-display text-base leading-tight font-semibold tracking-tight text-[#1C1917] sm:text-lg lg:whitespace-nowrap lg:shrink-0 hover:text-[#1E3A8A] transition-colors"
         >
-          Access to Learn
+          Educational Access Through Time
         </a>
 
         {/* Zone 2: Concise single-line page navigation */}
-        <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-6">
+        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-5">
           {NAV_LINKS.map((link) => {
             const isCurrent = activePage === link.page;
             return (
@@ -114,7 +114,7 @@ export function SiteHeader({
             aria-expanded={menuOpen}
             aria-controls="mobile-nav-menu"
             aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md border border-[#D9D3C7] bg-white text-[#1C1917] hover:bg-[#EFECE4] md:hidden cursor-pointer"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md border border-[#D9D3C7] bg-white text-[#1C1917] hover:bg-[#EFECE4] lg:hidden cursor-pointer"
           >
             {menuOpen ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
           </button>
@@ -126,7 +126,7 @@ export function SiteHeader({
         <nav
           id="mobile-nav-menu"
           aria-label="Mobile navigation"
-          className="border-t border-[#D9D3C7] bg-[#FFFFFF] px-4 py-4 md:hidden"
+          className="border-t border-[#D9D3C7] bg-[#FFFFFF] px-4 py-4 lg:hidden"
         >
           <ul className="flex flex-col gap-1">
             <li>
